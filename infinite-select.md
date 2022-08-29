@@ -1,3 +1,4 @@
+```
 new AlloyTouch({
     touch: container,
     target: { y: -1 * preSelectedIndex * step },
